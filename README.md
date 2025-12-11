@@ -21,4 +21,3 @@ git clone https://github.com/VadKol/staff_time_tracker.git
 cd staff_time_tracker
 npm install
 npm run dev
-'''
