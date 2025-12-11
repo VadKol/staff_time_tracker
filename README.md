@@ -1,6 +1,6 @@
 # Staff Time Tracker
 
-A simple web app to track work hours and manage team tasks. Perfect for small teams or freelancers.
+A simple web app to track work hours and manage team tasks. Perfect for small team in restaurant.
 
 ## Features
 
